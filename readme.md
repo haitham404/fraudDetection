@@ -4,13 +4,13 @@ This project focuses on detecting fraudulent transactions using Machine Learning
 
 ---
 
-## 📌 Problem
+##  Problem
 
 Fraud detection is a highly **imbalanced classification** problem where fraudulent transactions are extremely rare compared to normal ones.
 
 ---
 
-## ⚙Project Pipeline
+## Project Pipeline
 
 1. **Data Loading**
 2. **Feature Selection (from config)**
@@ -71,7 +71,7 @@ Instead of using default threshold (0.5), we:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ├── data/
