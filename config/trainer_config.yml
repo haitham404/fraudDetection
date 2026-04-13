@@ -1,0 +1,16 @@
+trainer:
+
+  Logistic_Regression:
+    train: True
+    parameters:
+      class_weight: balanced
+      max_iter: 500
+
+  Neural_Network:
+    train: True
+    parameters:
+      hidden_layer_sizes: "(64,32)"
+      activation: relu
+      solver: adam
+      max_iter: 500
+
